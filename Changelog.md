@@ -2,6 +2,13 @@
 
 See also the [releases](https://github.com/eduardoabreu81/visage-forge-neo/releases).
 
+## v0.6.0 - Runs On reForge
+
+- **Works on reForge** - face swap, restore and refine in txt2img and through the API now work on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Gradio 6), with the onnxruntime reForge already has and the models folder of your choice (**Settings → Visage → Models folder**, so a Forge Neo install can share its models)
+- **Refine no longer fails silently on reForge** - the refine pass came out as the plain swap there; it now blends the new face into the scene as it does on Forge Neo
+- **The infotext tells the truth** - when a refine fails, the picture's generation info no longer says it was refined
+- Forge Neo works as before
+
 ## v0.5.2 - Forge Neo's New Presets
 
 - **Extras refine follows the UI preset again** - on a Forge Neo with the [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680), a refine with empty fields fell back to Euler, Simple, 20 steps, CFG 7; it now takes the selected preset's img2img values, presets of your own from the **Preset Editor** included
