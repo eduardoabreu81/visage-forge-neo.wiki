@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/visage-forge-neo/releases).
 
+## v0.6.1 - Quieter reForge Console
+
+- **No "not verified with third-party scripts" notice for Visage on reForge** - reForge named it on every generation of a family it has not verified; Visage works on the finished picture and refines with the loaded checkpoint, so it runs the same on every model
+- Forge Neo works as before
+
 ## v0.6.0 - Runs On reForge
 
 - **Works on reForge** - face swap, restore and refine in txt2img and through the API now work on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Gradio 6), with the onnxruntime reForge already has and the models folder of your choice (**Settings → Visage → Models folder**, so a Forge Neo install can share its models)
