@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/visage-forge-neo/releases).
 
+## v0.6.2 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.6.1 - Quieter reForge Console
 
 - **No "not verified with third-party scripts" notice for Visage on reForge** - reForge named it on every generation of a family it has not verified; Visage works on the finished picture and refines with the loaded checkpoint, so it runs the same on every model
